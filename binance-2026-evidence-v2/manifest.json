@@ -1,0 +1,76 @@
+{
+  "prepared": "2026-11-29",
+  "python_used": "3.12.14",
+  "files": [
+    {
+      "name": "analyze_observations.py",
+      "bytes": 1525,
+      "sha256": "b89f907a2887ff5794a46558c0cdb904a58384c67331e2bde0a1b4d0b592a1fd"
+    },
+    {
+      "name": "claim_matrix.json",
+      "bytes": 2173,
+      "sha256": "98a41d973bd808e66a1404144df532b7613a027fefbaeb8ef044e9370ea4cf92"
+    },
+    {
+      "name": "expected_observation_interval.json",
+      "bytes": 274,
+      "sha256": "5c038c9e274a97109c644098ef7a4450fa560584ef79f6b03f3faf0ecc94f195"
+    },
+    {
+      "name": "expected_source_dependency.json",
+      "bytes": 5145,
+      "sha256": "e435cc7b8144164dab479e162a8f7f31be2233f48ed25ef9f03caed9f2a436e7"
+    },
+    {
+      "name": "expected_timeline_utc.json",
+      "bytes": 1027,
+      "sha256": "7ab427d6ad7132e6993e24981a3811bb44cb4263ea3522acf87b3cae7de4cc95"
+    },
+    {
+      "name": "explorer_observations.json",
+      "bytes": 2477,
+      "sha256": "d47ea240cd512b8689f779c5f836046e313fa599e46f3ce1042cd6f9d1c97fe4"
+    },
+    {
+      "name": "final_access_audit.json",
+      "bytes": 799,
+      "sha256": "03b5be400929710a1186a5b50988a429b26e789ae00bd92674a627be893c9269"
+    },
+    {
+      "name": "normalize_timeline.py",
+      "bytes": 1503,
+      "sha256": "be22047ce3e8b9758be2e38a0da347d3c14ed806e64c14fa6f8e25c2f16e4b41"
+    },
+    {
+      "name": "README.md",
+      "bytes": 3669,
+      "sha256": "e2ec941afe469cc1fab301fb87c9705fe1b7e835cbb496fca8cda06d3b050e2e"
+    },
+    {
+      "name": "requirements.txt",
+      "bytes": 16,
+      "sha256": "beb918b9ba17304276b4e3f2811d4c9fab959333bb7ff9a164f53d19c4426861"
+    },
+    {
+      "name": "source_dependency.py",
+      "bytes": 1094,
+      "sha256": "fa628fe476c070876a2e13c6105add592b541f9cb77167d9ef8c2c75f59bf959"
+    },
+    {
+      "name": "source_verification.json",
+      "bytes": 9046,
+      "sha256": "c8837441362e638e663bd04645936c028e2239c2bf6cc6bfcbdc9e6cb3141535"
+    },
+    {
+      "name": "timeline_inputs.json",
+      "bytes": 879,
+      "sha256": "0a758bb3ed2a47bcf231f8563a82233be297aa9fcb9655d3464c6551bd880207"
+    },
+    {
+      "name": "verify_reproduction.py",
+      "bytes": 1497,
+      "sha256": "443f99d1149c172f8d729a6a8f1ce3f180eb74aea02c94e2c359f0796fcfcc1a"
+    }
+  ]
+}

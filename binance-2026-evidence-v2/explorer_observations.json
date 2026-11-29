@@ -1,0 +1,48 @@
+{
+  "access_date": "2026-11-29",
+  "collection_method": "Fields transcribed from Bitquery Explorer pages returned by the web tool; not raw JSON-RPC receipts or own-node verification",
+  "provider_independence": "The investigation article and the two explorer pages share the same provider. They are not independent corroborating providers.",
+  "investigation_url": "https://bitquery.io/investigations/binance-hack",
+  "observations": [
+    {
+      "id": "TX1",
+      "hash": "0xad99264d5532ae0dd04b2004eebda05f25657e70dacb764f7ac8d4ccd051298b",
+      "url": "https://explorer.bitquery.io/ethereum/tx/0xad99264d5532ae0dd04b2004eebda05f25657e70dacb764f7ac8d4ccd051298b",
+      "displayed_status": "Success",
+      "displayed_utc": "2026-10-29T20:20:59+00:00",
+      "displayed_block": 26300753,
+      "displayed_from": "0x7c8601d4645b93cea45f71e118a729332e6b5ca0",
+      "displayed_to": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "displayed_value_eth": 0,
+      "article_assigned_role": "delegation setup",
+      "authorization_list_inspected": false,
+      "transaction_type_independently_confirmed": false
+    },
+    {
+      "id": "TX3",
+      "hash": "0xafbf94c92a8d749988411669fa14d4f8866d9b4420b4ebd299f28e958dac7209",
+      "url": "https://explorer.bitquery.io/ethereum/tx/0xafbf94c92a8d749988411669fa14d4f8866d9b4420b4ebd299f28e958dac7209",
+      "displayed_status": "Success",
+      "displayed_utc": "2026-10-30T00:10:35+00:00",
+      "displayed_block": 26301896,
+      "displayed_from": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "displayed_to": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "displayed_value_eth": 0,
+      "article_assigned_role": "delegation revocation",
+      "authorization_list_inspected": false,
+      "transaction_type_independently_confirmed": false
+    }
+  ],
+  "unverified_candidate": {
+    "id": "TX2",
+    "hash": "0x53bd38b816c23e74134786c29a8c18d792777998a3b9326047b583100e88e2f3",
+    "article_assigned_role": "main drain",
+    "explorer_display_inspected": false,
+    "reason": "Bitquery Explorer timed out and a subsequent request was inaccessible"
+  },
+  "failed_access": [
+    {"provider": "Etherscan", "targets": ["TX1", "TX2", "TX3"], "outcome": "web fetch returned HTTP 403 for each"},
+    {"provider": "Blockscout public API", "targets": ["TX1", "TX3"], "outcome": "not accessible through web tool"},
+    {"provider": "Bitquery Explorer", "targets": ["TX2"], "outcome": "timeout, then inaccessible"}
+  ]
+}

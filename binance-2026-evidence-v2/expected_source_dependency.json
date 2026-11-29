@@ -1,0 +1,230 @@
+{
+  "scenarios": {
+    "baseline": [
+      {
+        "id": "C01",
+        "assertion_sources_remaining": [
+          1,
+          2,
+          3
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C02",
+        "assertion_sources_remaining": [
+          1,
+          2,
+          3
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C03",
+        "assertion_sources_remaining": [
+          1
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C04",
+        "assertion_sources_remaining": [
+          1
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C05",
+        "assertion_sources_remaining": [
+          1
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C06",
+        "assertion_sources_remaining": [
+          1,
+          2,
+          8
+        ],
+        "protocol_sources_remaining": [
+          4
+        ],
+        "retained_field_sources_remaining": [
+          9,
+          10
+        ]
+      },
+      {
+        "id": "C07",
+        "assertion_sources_remaining": [
+          1
+        ],
+        "protocol_sources_remaining": [
+          4
+        ],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C08",
+        "assertion_sources_remaining": [
+          2,
+          3
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      }
+    ],
+    "without_company": [
+      {
+        "id": "C01",
+        "assertion_sources_remaining": [
+          2,
+          3
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C02",
+        "assertion_sources_remaining": [
+          2,
+          3
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C03",
+        "assertion_sources_remaining": [],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C04",
+        "assertion_sources_remaining": [],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C05",
+        "assertion_sources_remaining": [],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C06",
+        "assertion_sources_remaining": [
+          2,
+          8
+        ],
+        "protocol_sources_remaining": [
+          4
+        ],
+        "retained_field_sources_remaining": [
+          9,
+          10
+        ]
+      },
+      {
+        "id": "C07",
+        "assertion_sources_remaining": [],
+        "protocol_sources_remaining": [
+          4
+        ],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C08",
+        "assertion_sources_remaining": [
+          2,
+          3
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      }
+    ],
+    "without_bitquery": [
+      {
+        "id": "C01",
+        "assertion_sources_remaining": [
+          1,
+          2,
+          3
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C02",
+        "assertion_sources_remaining": [
+          1,
+          2,
+          3
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C03",
+        "assertion_sources_remaining": [
+          1
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C04",
+        "assertion_sources_remaining": [
+          1
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C05",
+        "assertion_sources_remaining": [
+          1
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C06",
+        "assertion_sources_remaining": [
+          1,
+          2
+        ],
+        "protocol_sources_remaining": [
+          4
+        ],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C07",
+        "assertion_sources_remaining": [
+          1
+        ],
+        "protocol_sources_remaining": [
+          4
+        ],
+        "retained_field_sources_remaining": []
+      },
+      {
+        "id": "C08",
+        "assertion_sources_remaining": [
+          2,
+          3
+        ],
+        "protocol_sources_remaining": [],
+        "retained_field_sources_remaining": []
+      }
+    ]
+  },
+  "limitation": "Source counts and remaining references do not establish independent origins, confidence or truth."
+}

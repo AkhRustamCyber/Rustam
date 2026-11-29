@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "reference": "Binance Blog, \"Binance October 29 Security Incident: Preliminary Findings and Response Update,\" preliminary company report, November 3, 2026 update context. Accessed: November 29, 2026.",
+    "urls": [
+      "https://www.binance.com/en-AE/square/post/384328127385979"
+    ],
+    "access_date": "2026-11-29",
+    "source_type": "preliminary company report",
+    "final_audit_status": "metadata and relevant passages reopened",
+    "student_verification": "Authors report joint checking of sources and information; no separate per-source sign-off supplied.",
+    "verification_date": "2026-11-29",
+    "evidentiary_role": "Internal sequence and explicitly labeled company times; preliminary, not independent artifacts.",
+    "passages_checked": "Opening; What Happened on October 29; Attack Preparation.",
+    "doi_check": "Not applicable; URL reference."
+  },
+  {
+    "id": 2,
+    "reference": "Chainalysis Team, \"The $6.4 Billion Binance Hack: Tracing the North Korea Link,\" October 30, 2026, with subsequent snapshot updates. Accessed: November 29, 2026.",
+    "urls": [
+      "https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/"
+    ],
+    "access_date": "2026-11-29",
+    "source_type": "investigator article",
+    "final_audit_status": "metadata and relevant passages reopened",
+    "student_verification": "Authors report joint checking of sources and information; no separate per-source sign-off supplied.",
+    "verification_date": "2026-11-29",
+    "evidentiary_role": "Investigator account of outflows and attribution; not internal AI-tool forensic proof.",
+    "passages_checked": "Title/date/byline; Key takeaways; How did the Binance hack happen?; attribution section.",
+    "doi_check": "Not applicable; URL reference."
+  },
+  {
+    "id": 3,
+    "reference": "Federal Bureau of Investigation, \"North Korea Responsible for $6 Billion+ Binance Attack,\" October 31, 2026. Accessed: November 29, 2026.",
+    "urls": [
+      "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack"
+    ],
+    "access_date": "2026-11-29",
+    "source_type": "agency advisory",
+    "final_audit_status": "metadata and relevant passages reopened",
+    "student_verification": "Authors report joint checking of sources and information; no separate per-source sign-off supplied.",
+    "verification_date": "2026-11-29",
+    "evidentiary_role": "Official theft and attribution assessment; not internal tool mechanism.",
+    "passages_checked": "Title/date; opening theft and attribution statement.",
+    "doi_check": "Not applicable; URL reference."
+  },
+  {
+    "id": 4,
+    "reference": "V. Buterin, S. Wilson, A. Dietrichs and lightclient, \"EIP-7702: Set Code for EOAs,\" Ethereum Improvement Proposals, no. 7702, created May 7, 2024. Accessed: November 29, 2026.",
+    "urls": [
+      "https://eips.ethereum.org/EIPS/eip-7702"
+    ],
+    "access_date": "2026-11-29",
+    "source_type": "protocol specification",
+    "final_audit_status": "metadata and relevant passages reopened",
+    "student_verification": "Authors report joint checking of sources and information; no separate per-source sign-off supplied.",
+    "verification_date": "2026-11-29",
+    "evidentiary_role": "Signature/nonce validation, persistent delegation, zero-address clearing; not incident proof.",
+    "passages_checked": "Authors/Created; Specification/Behavior steps1-9; Persistence of code delegation; Clearing delegation indicators.",
+    "doi_check": "Not applicable; URL reference."
+  },
+  {
+    "id": 5,
+    "reference": "S. Rose, O. Borchert, S. Mitchell and S. Connelly, Zero Trust Architecture, NIST SP 800-207, August 2020. doi: 10.6028/NIST.SP.800-207.",
+    "urls": [
+      "https://csrc.nist.gov/pubs/sp/800/207/final"
+    ],
+    "access_date": "2026-11-29",
+    "source_type": "official technical publication",
+    "final_audit_status": "metadata and relevant passages reopened",
+    "student_verification": "Authors report joint checking of sources and information; no separate per-source sign-off supplied.",
+    "verification_date": "2026-11-29",
+    "evidentiary_role": "Resource-centered authorization framework; not actual exchange policy.",
+    "passages_checked": "Original metadata and abstract; DOI opened original NIST PDF, cover and abstract inspected.",
+    "doi_check": "Resolved to original NIST PDF."
+  },
+  {
+    "id": 6,
+    "reference": "M. Qi, Q. Wang, R. Li, T. Zhu and S. Chen, \"EIP-7702 Phishing Attack,\" arXiv:2512.12174v1, December 13, 2025. Preprint. doi: 10.48550/arXiv.2512.12174.",
+    "urls": [
+      "https://arxiv.org/abs/2512.12174v1"
+    ],
+    "access_date": "2026-11-29",
+    "source_type": "preprint",
+    "final_audit_status": "metadata and relevant passages reopened",
+    "student_verification": "Authors report joint checking of sources and information; no separate per-source sign-off supplied.",
+    "verification_date": "2026-11-29",
+    "evidentiary_role": "Delegation-state background; no incident attribution or replicated performance.",
+    "passages_checked": "Version metadata, abstract, section3.2 Delegation State Transition, section9 Conclusion.",
+    "doi_check": "DOI matches the official arXiv page; doi.org resolver could not be opened in final audit."
+  },
+  {
+    "id": 7,
+    "reference": "T. Shi, J. He, Z. Wang, H. Li, L. Wu, W. Guo and D. Song, \"Progent: Securing AI Agents with Privilege Control,\" arXiv:2504.11703v3, May 14, 2026 revision; first submitted April 16, 2025. Preprint. doi: 10.48550/arXiv.2504.11703.",
+    "urls": [
+      "https://arxiv.org/abs/2504.11703v3"
+    ],
+    "access_date": "2026-11-29",
+    "source_type": "preprint",
+    "final_audit_status": "metadata and relevant passages reopened",
+    "student_verification": "Authors report joint checking of sources and information; no separate per-source sign-off supplied.",
+    "verification_date": "2026-11-29",
+    "evidentiary_role": "Agent privilege controls; threat model excludes modification of agent internals; no prevention effect demonstrated.",
+    "passages_checked": "Version metadata, abstract, section3.2 Threat Model, section11 Conclusion.",
+    "doi_check": "DOI matches the official arXiv page; doi.org resolver could not be opened in final audit."
+  },
+  {
+    "id": 8,
+    "reference": "G. Agarwal, \"Binance Hack: $6.3B Drained on 9 Chains, $2.8B Frozen,\" Bitquery, investigation covering October 29–November 19, 2026; November 19 data-verification label. Accessed: November 29, 2026.",
+    "urls": [
+      "https://bitquery.io/investigations/binance-hack"
+    ],
+    "access_date": "2026-11-29",
+    "source_type": "investigator article",
+    "final_audit_status": "metadata and relevant passages reopened",
+    "student_verification": "Authors report joint checking of sources and information; no separate per-source sign-off supplied.",
+    "verification_date": "2026-11-29",
+    "evidentiary_role": "Investigator labels, hashes and timestamp pair; same provider as explorer.",
+    "passages_checked": "Metadata/byline; attack mechanism; methodology lines near258-277; record list near299-309.",
+    "doi_check": "Not applicable; URL reference."
+  },
+  {
+    "id": 9,
+    "reference": "Bitquery Explorer, Ethereum Mainnet transaction 0xad99264d5532ae0dd04b2004eebda05f25657e70dacb764f7ac8d4ccd051298b, overview. Accessed: November 29, 2026.",
+    "urls": [
+      "https://explorer.bitquery.io/ethereum/tx/0xad99264d5532ae0dd04b2004eebda05f25657e70dacb764f7ac8d4ccd051298b"
+    ],
+    "access_date": "2026-11-29",
+    "source_type": "explorer overview",
+    "final_audit_status": "earlier transcription retained; final reopening unavailable",
+    "student_verification": "Authors report joint checking of sources and information; no separate per-source sign-off supplied.",
+    "verification_date": "2026-11-29",
+    "evidentiary_role": "Earlier provider-display fields only; no raw receipts or authorization list.",
+    "passages_checked": "Earlier retained explorer overview; final audit fetch unavailable.",
+    "doi_check": "Not applicable; URL reference."
+  },
+  {
+    "id": 10,
+    "reference": "Bitquery Explorer, Ethereum Mainnet transaction 0xafbf94c92a8d749988411669fa14d4f8866d9b4420b4ebd299f28e958dac7209, overview. Accessed: November 29, 2026.",
+    "urls": [
+      "https://explorer.bitquery.io/ethereum/tx/0xafbf94c92a8d749988411669fa14d4f8866d9b4420b4ebd299f28e958dac7209"
+    ],
+    "access_date": "2026-11-29",
+    "source_type": "explorer overview",
+    "final_audit_status": "earlier transcription retained; final reopening unavailable",
+    "student_verification": "Authors report joint checking of sources and information; no separate per-source sign-off supplied.",
+    "verification_date": "2026-11-29",
+    "evidentiary_role": "Earlier provider-display fields only; no raw receipts or authorization list.",
+    "passages_checked": "Earlier retained explorer overview; final audit fetch unavailable.",
+    "doi_check": "Not applicable; URL reference."
+  }
+]

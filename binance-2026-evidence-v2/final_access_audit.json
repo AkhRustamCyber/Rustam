@@ -1,0 +1,22 @@
+{
+  "audit_date": "2026-11-29",
+  "explorer_recheck": {
+    "TX1": "web tool: not accessible",
+    "TX3": "web tool: not accessible"
+  },
+  "article_cross_check": {
+    "source_id": 8,
+    "TX1_label": "setup with 50 approvals, 20:20:59",
+    "TX3_label": "revokes approval, 00:10:35",
+    "dates": "article chronology: October29 and next-day October30",
+    "hashes_match_retained_inputs": true
+  },
+  "interpretation": "Article labels and earlier explorer observations share the same provider. Successful article access is not a fresh explorer or own-node check.",
+  "underlying_artifacts_obtained": false,
+  "doi_resolver": {
+    "NIST": "opened original PDF",
+    "Qi": "not accessible via web tool",
+    "Progent": "not accessible via web tool"
+  },
+  "archived_source_pages_included": false
+}

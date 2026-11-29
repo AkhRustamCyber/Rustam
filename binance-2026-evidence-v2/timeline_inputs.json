@@ -1,0 +1,37 @@
+[
+  {
+    "id": "T4_start",
+    "reported_time": "2026-10-29T17:05",
+    "zone": "America/Sao_Paulo",
+    "source_id": 1,
+    "qualifier": "start of reported XRP interval"
+  },
+  {
+    "id": "T4_end",
+    "reported_time": "2026-10-29T17:09",
+    "zone": "America/Sao_Paulo",
+    "source_id": 1,
+    "qualifier": "end of reported XRP interval"
+  },
+  {
+    "id": "T5_approximate",
+    "reported_time": "2026-10-29T16:20",
+    "zone": "America/New_York",
+    "source_id": 2,
+    "qualifier": "approximate beginning of outflows"
+  },
+  {
+    "id": "T6",
+    "reported_time": "2026-10-29T20:56",
+    "zone": "America/Sao_Paulo",
+    "source_id": 1,
+    "qualifier": "company-reported final transfer"
+  },
+  {
+    "id": "T7",
+    "reported_time": "2026-10-29T21:10",
+    "zone": "America/Sao_Paulo",
+    "source_id": 1,
+    "qualifier": "company-reported removal of delegation"
+  }
+]

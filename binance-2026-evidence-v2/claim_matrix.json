@@ -1,0 +1,96 @@
+[
+  {
+    "id": "C01",
+    "topic": "Incident date",
+    "assertion_sources": [
+      1,
+      2,
+      3
+    ],
+    "protocol_sources": [],
+    "retained_field_sources": [],
+    "assessment": "Several publishers report the date; origin independence is not established."
+  },
+  {
+    "id": "C02",
+    "topic": "Impact estimates",
+    "assertion_sources": [
+      1,
+      2,
+      3
+    ],
+    "protocol_sources": [],
+    "retained_field_sources": [],
+    "assessment": "Reported amounts differ by scope, valuation and update; not recomputed."
+  },
+  {
+    "id": "C03",
+    "topic": "Employee-device compromise",
+    "assertion_sources": [
+      1
+    ],
+    "protocol_sources": [],
+    "retained_field_sources": [],
+    "assessment": "Company narrative; device artifacts unavailable."
+  },
+  {
+    "id": "C04",
+    "topic": "Internal AI-tool foothold",
+    "assertion_sources": [
+      1
+    ],
+    "protocol_sources": [],
+    "retained_field_sources": [],
+    "assessment": "Company narrative; mechanism undisclosed."
+  },
+  {
+    "id": "C05",
+    "topic": "Access to signing operations",
+    "assertion_sources": [
+      1
+    ],
+    "protocol_sources": [],
+    "retained_field_sources": [],
+    "assessment": "Company narrative; access/signing logs unavailable."
+  },
+  {
+    "id": "C06",
+    "topic": "Ethereum delegation",
+    "assertion_sources": [
+      1,
+      2,
+      8
+    ],
+    "protocol_sources": [
+      4
+    ],
+    "retained_field_sources": [
+      9,
+      10
+    ],
+    "assessment": "Incident assertions plus protocol context and retained overview fields; payloads unavailable."
+  },
+  {
+    "id": "C07",
+    "topic": "Suspension versus clearing",
+    "assertion_sources": [
+      1
+    ],
+    "protocol_sources": [
+      4
+    ],
+    "retained_field_sources": [],
+    "assessment": "Company containment account; protocol distinguishes operations, without proving chronology."
+  },
+  {
+    "id": "C08",
+    "topic": "Actor attribution",
+    "assertion_sources": [
+      2,
+      3
+    ],
+    "protocol_sources": [],
+    "retained_field_sources": [],
+    "assessment": "Agency/investigator assessments; attribution not independently reproduced."
+  }
+]

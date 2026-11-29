@@ -9,8 +9,8 @@
     },
     {
       "name": "claim_matrix.json",
-      "bytes": 2173,
-      "sha256": "98a41d973bd808e66a1404144df532b7613a027fefbaeb8ef044e9370ea4cf92"
+      "bytes": 2185,
+      "sha256": "328c0a1e0c67bcee2e328426cae22cba63dea9803e7752bd83a58f7cff3d9ccb"
     },
     {
       "name": "expected_observation_interval.json",

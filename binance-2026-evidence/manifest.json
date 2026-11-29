@@ -1,0 +1,51 @@
+{
+  "prepared": "2026-11-29",
+  "python_used": "3.12.14",
+  "files": [
+    {
+      "name": "analyze_observations.py",
+      "bytes": 1067,
+      "sha256": "b940213d691994dff84aac37d72a0b8fd1b5fd149439199dac153b041b766eea"
+    },
+    {
+      "name": "claim_register.json",
+      "bytes": 1656,
+      "sha256": "6e1b8c463f24078ff34f4e44721ef02b0f6fa5fbea2f97491932f98ad461c786"
+    },
+    {
+      "name": "expected_observation_interval.json",
+      "bytes": 274,
+      "sha256": "5c038c9e274a97109c644098ef7a4450fa560584ef79f6b03f3faf0ecc94f195"
+    },
+    {
+      "name": "expected_timeline_utc.json",
+      "bytes": 1027,
+      "sha256": "7ab427d6ad7132e6993e24981a3811bb44cb4263ea3522acf87b3cae7de4cc95"
+    },
+    {
+      "name": "explorer_observations.json",
+      "bytes": 2477,
+      "sha256": "d47ea240cd512b8689f779c5f836046e313fa599e46f3ce1042cd6f9d1c97fe4"
+    },
+    {
+      "name": "normalize_timeline.py",
+      "bytes": 1153,
+      "sha256": "cb114e5acab5688db31f00f16d05149fa28f9bfc252a85099c305314fb7970e1"
+    },
+    {
+      "name": "README.txt",
+      "bytes": 2259,
+      "sha256": "c6d050275134f9f2b68ef6963480c2fd2e4b2999f8114f1c88774b3c5c333758"
+    },
+    {
+      "name": "requirements.txt",
+      "bytes": 16,
+      "sha256": "beb918b9ba17304276b4e3f2811d4c9fab959333bb7ff9a164f53d19c4426861"
+    },
+    {
+      "name": "sources.json",
+      "bytes": 3615,
+      "sha256": "0da14f626eb86ab74f0b3fc93f414bd96f787e98351666e89c6c1ecd1faad3ba"
+    }
+  ]
+}

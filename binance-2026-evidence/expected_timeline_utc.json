@@ -1,0 +1,36 @@
+{
+  "tzdata_version": "2026.6",
+  "records": [
+    {
+      "id": "T4_start",
+      "reported_time": "2026-10-29T17:05",
+      "zone_assumption": "America/Sao_Paulo",
+      "utc": "2026-10-29T20:05:00+00:00"
+    },
+    {
+      "id": "T4_end",
+      "reported_time": "2026-10-29T17:09",
+      "zone_assumption": "America/Sao_Paulo",
+      "utc": "2026-10-29T20:09:00+00:00"
+    },
+    {
+      "id": "T5_approximate",
+      "reported_time": "2026-10-29T16:20",
+      "zone_assumption": "America/New_York",
+      "utc": "2026-10-29T20:20:00+00:00"
+    },
+    {
+      "id": "T6",
+      "reported_time": "2026-10-29T20:56",
+      "zone_assumption": "America/Sao_Paulo",
+      "utc": "2026-10-29T23:56:00+00:00"
+    },
+    {
+      "id": "T7",
+      "reported_time": "2026-10-29T21:10",
+      "zone_assumption": "America/Sao_Paulo",
+      "utc": "2026-10-30T00:10:00+00:00"
+    }
+  ],
+  "limitation": "Reported times only; source labels mapped to named IANA zones. No raw transaction verification."
+}

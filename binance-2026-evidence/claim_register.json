@@ -1,0 +1,77 @@
+[
+  {
+    "id": "C01",
+    "topic": "Incident date",
+    "sources": [
+      1,
+      2,
+      3
+    ],
+    "assessment": "Reported by several publishers; independence not established"
+  },
+  {
+    "id": "C02",
+    "topic": "Impact estimates",
+    "sources": [
+      1,
+      2,
+      3
+    ],
+    "assessment": "Different source definitions and valuation snapshots"
+  },
+  {
+    "id": "C03",
+    "topic": "Employee-device compromise",
+    "sources": [
+      1
+    ],
+    "assessment": "Preliminary company account; no device artifacts inspected"
+  },
+  {
+    "id": "C04",
+    "topic": "Internal AI-tool foothold",
+    "sources": [
+      1
+    ],
+    "assessment": "Preliminary company account; mechanism unresolved"
+  },
+  {
+    "id": "C05",
+    "topic": "Access to signing infrastructure",
+    "sources": [
+      1
+    ],
+    "assessment": "Preliminary company account; no internal access logs"
+  },
+  {
+    "id": "C06",
+    "topic": "Ethereum delegation",
+    "sources": [
+      1,
+      2,
+      4,
+      8,
+      9,
+      10
+    ],
+    "assessment": "Reported interpretation plus protocol and limited explorer metadata; payloads unavailable"
+  },
+  {
+    "id": "C07",
+    "topic": "Service suspension versus delegation clearing",
+    "sources": [
+      1,
+      4
+    ],
+    "assessment": "Protocol consistency check; operational sequence not independently reconstructed"
+  },
+  {
+    "id": "C08",
+    "topic": "Actor attribution",
+    "sources": [
+      2,
+      3
+    ],
+    "assessment": "Investigator/government assessments; attribution not independently reproduced"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "start_id": "TX1",
+  "end_id": "TX3",
+  "interval_seconds": 13776,
+  "hours": 3,
+  "minutes": 49,
+  "seconds": 36,
+  "interpretation": "Interval between provider-displayed timestamps only; not independently established exposure, detection or response latency."
+}
